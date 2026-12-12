@@ -70,7 +70,3 @@ The [Credit Card Fraud Detection dataset](https://www.openml.org/d/1597) (ULB Ma
 - **Two days of data:** each test period holds only 34–80 frauds, so model differences under about 0.05 AP aren't meaningful. Fraud patterns also drift over months, which two days can't show.
 - **No card or customer ID:** a $1 card-testing charge is cheap in itself but often comes before larger fraud on the same card. The dataset can't link the two.
 - **Simple cost model:** it assumes every alert is reviewed, every alerted fraud is stopped, and every missed fraud is lost in full.
-
-## Acknowledgements
-
-This project began as a group project (Group 6). The original group notebook and report are in this repository's history.
