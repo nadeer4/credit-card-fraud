@@ -1,0 +1,8 @@
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+*.egg-info/
+.venv/
+# the dataset is 150 MB; src/fraud/data.py downloads it from OpenML on first use
+data/creditcard.parquet
+models/
